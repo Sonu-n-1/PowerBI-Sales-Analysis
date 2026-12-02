@@ -48,11 +48,5 @@ may change when filters are applied.
 #### Tools Used
 - Microsoft Power BI Desktop
 - Power BI visualizations and report filters
-## Project Files
-Suggested repository structure:
 
-PowerBI-Sales-Analysis/
-- Sales_Analysis.pbix
-- Sales_Analysis.pbit
-- README.md
 
