@@ -49,4 +49,12 @@ may change when filters are applied.
 - Microsoft Power BI Desktop
 - Power BI visualizations and report filters
 
+#### How to View the Project
+1. Clone or download this GitHub repository.
+2. Open Sales_Analysis.pbix in Microsoft Power BI Desktop, if the
+   PBIX file is included.
+3. If using Sales_Analysis.pbit, open the template and provide the
+   required data source details when prompted.
+4. Refresh the data if required.
+5. Use the region and state slicers to explore the report.
 
