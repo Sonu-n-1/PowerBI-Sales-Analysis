@@ -52,8 +52,7 @@ may change when filters are applied.
 Suggested repository structure:
 
 PowerBI-Sales-Analysis/
-│
-├── Sales_Analysis.pbix
-├── Sales_Analysis.pbit
-└── README.md
+- Sales_Analysis.pbix
+- Sales_Analysis.pbit
+- README.md
 
